@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 import { Closing } from "@/components/wedding/Closing";
-import { Countdown } from "@/components/wedding/Countdown";
 import { Curtains } from "@/components/wedding/Curtains";
 import { Details } from "@/components/wedding/Details";
 import { Family } from "@/components/wedding/Family";
@@ -31,7 +30,6 @@ export default function App() {
         <Details />
         <Gallery />
         <Program />
-        <Countdown />
         <Family />
         <Rsvp />
         <Closing />
