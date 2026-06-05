@@ -57,7 +57,7 @@ export function Curtains({ open, forceMount, onOpened }: Props) {
               >
                 Z &amp; M
               </div>
-              <div className="mt-4 font-display tracking-[0.5em] text-xs md:text-sm text-[oklch(0.78_0.13_80)]">
+              <div className="mt-4 font-display tracking-[0.5em] text-xs md:text-sm text-[oklch(0.78_0.13_80)] ">
                 ZEYNEP &middot; MEHMET
               </div>
             </motion.div>

@@ -75,8 +75,8 @@ export function Hero() {
 
           <Ornament className="mx-auto mt-6 w-48 md:w-64 text-[oklch(0.62_0.13_70)]" />
 
-          <h1 className="mt-6 font-script text-6xl md:text-8xl leading-[0.9] text-gold-foil">
-            <AnimatedName text="Zeynep" />
+          <h1 className="mt-6 font-script text-6xl md:text-8xl leading-[0.9] text-black">
+            <AnimatedName text="Zeynep"  />
             <span className="block font-serif italic text-3xl md:text-4xl text-[oklch(0.45_0.04_60)] my-2 md:my-3">
               &amp;
             </span>
